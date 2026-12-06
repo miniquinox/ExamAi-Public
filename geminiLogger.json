@@ -1286,5 +1286,12 @@
     "start_date": "2026-11-26",
     "commit_count": 9,
     "release_notes": "• **Introducing AI Homework Tutor**: Students on mobile and web can now access step-by-step guidance, customize tutoring styles, and easily manage daily help limits.\n• **Offline Exam Submissions**: Students sitting for physical exams without internet access can now securely save their work to an encrypted vault on their mobile device and upload it for grading once back online.\n• **Upgraded Presentation Decks**: Added 25 new layouts with multi-image support, mobile security protections, and integrated AI chat features, backed by smarter backend processing.\n• **Improved Quiz Grading**: Enhanced AI-powered evaluation for long-answer questions in both lesson and practice quizzes to ensure more accurate and consistent feedback.\n• **Usability Enhancements**: Enjoy a smoother login experience with automatic email formatting, seamless background saving during AI chats, and an easier way to leave App Store reviews on iOS devices."
+  },
+  {
+    "label": "Daily Update - Dec 5th",
+    "type": "day",
+    "start_date": "2026-12-05",
+    "commit_count": 11,
+    "release_notes": "• **Expanded offline grading support** for partner institutions, transitioning key schools to our dedicated tablet platform for improved local reliability during exams.\n• **Performance optimizations** for tablet devices, significantly reducing memory usage for a faster, more responsive grading experience.\n• **Seamless over-the-air updates** delivered directly to tablet-enabled schools, ensuring easy access to the latest platform improvements and features.\n• **Resolved a sign-in issue** that previously prevented some users from logging into the web portal on tablet devices.\n• **Backend and security enhancements** to further safeguard student data and improve overall system stability."
   }
 ]
