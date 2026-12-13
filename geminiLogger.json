@@ -1293,5 +1293,12 @@
     "start_date": "2026-12-05",
     "commit_count": 11,
     "release_notes": "• **Expanded offline grading support** for partner institutions, transitioning key schools to our dedicated tablet platform for improved local reliability during exams.\n• **Performance optimizations** for tablet devices, significantly reducing memory usage for a faster, more responsive grading experience.\n• **Seamless over-the-air updates** delivered directly to tablet-enabled schools, ensuring easy access to the latest platform improvements and features.\n• **Resolved a sign-in issue** that previously prevented some users from logging into the web portal on tablet devices.\n• **Backend and security enhancements** to further safeguard student data and improve overall system stability."
+  },
+  {
+    "label": "Week 50 - Dec 7th to 13th",
+    "type": "week",
+    "start_date": "2026-12-07",
+    "commit_count": 7,
+    "release_notes": "• **Improved Login Reliability:** Extended the validity of email verification links to 24 hours for easier student access, and optimized mobile sign-ins to prevent timeouts on slower internet connections.\n• **Enhanced Tablet App Stability:** Upgraded the tablet exam application with automatic recovery features and improved partial backups to protect student progress and prevent data loss.\n• **Smarter Notifications:** Refined exam health checks to stop sending unnecessary \"action required\" email alerts for exams that have already concluded.\n• **Curriculum & Grading Updates:** Added support for Nigerian NUC CCMAS standards in course guides, and resolved an issue where manual overrides during paper triage were not saving correctly.\n• **PDF Processing Optimization:** Improved the performance of PDF grading uploads, ensuring smoother, more reliable processing without platform slowdowns.\n• **Backend Improvements:** Enhanced system-wide monitoring and server health checks to ensure higher platform uptime and reliability."
   }
 ]
